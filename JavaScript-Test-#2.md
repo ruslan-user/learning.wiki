@@ -9,7 +9,7 @@ In this test you will be creating a robot called "Spike". The robot will be able
 7. Call all the object functions to check if they work correctly
 
 _Part #2_ <br>
-We want to now what Spike is doing. When we call `startWalking` the robot must tell us that he is walking. And same with `stopWalking`, the robot must tell us that he is standing. <br>
+We want to know what Spike is doing. When we call `startWalking` the robot must tell us that he is walking. And same with `stopWalking`, the robot must tell us that he is standing. <br>
 1. Create a variable `robotIsWalking` (this variable will store a boolean value)
 2. In `startWalking` function body add `true` value to the `robotIsWalking` variable
 3. In `stopWalking` function body add `false` value to the `robotIsWalking` variable
